@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:53:56.892353+00:00",
+  "updated_at": "2026-12-19T23:45:13.071319+00:00",
   "data_referencia": "2026-12-19",
   "airport_icao": "SBPK",
   "airport_name": "SBPK",
@@ -76,28 +76,6 @@
       "fonte": "SIROS/ANAC",
       "rota": "SBGR",
       "rota_nome": "Sao Paulo / Guarulhos"
-    },
-    {
-      "callsign": "AZU2832",
-      "numero_voo": "2832",
-      "airline_icao": "AZU",
-      "airline": "Azul",
-      "equipamento_icao": "E295",
-      "equipamento": "Embraer E195-E2",
-      "assentos": "136",
-      "etapa": "1",
-      "tipo_operacao": "Domestico",
-      "tipo_servico": "REGULAR DE PASSAGEIROS DOMÉSTICA",
-      "origem_icao": "SBKP",
-      "destino_icao": "SBPK",
-      "partida_iso": "2026-12-21T14:05:00-03:00",
-      "chegada_iso": "2026-12-21T16:05:00-03:00",
-      "partida_brt": "14:05",
-      "chegada_brt": "16:05",
-      "status": "programado",
-      "fonte": "SIROS/ANAC",
-      "rota": "SBKP",
-      "rota_nome": "Campinas / Viracopos"
     }
   ],
   "departures": [
@@ -166,28 +144,6 @@
       "fonte": "SIROS/ANAC",
       "rota": "SBGR",
       "rota_nome": "Sao Paulo / Guarulhos"
-    },
-    {
-      "callsign": "AZU2833",
-      "numero_voo": "2833",
-      "airline_icao": "AZU",
-      "airline": "Azul",
-      "equipamento_icao": "E295",
-      "equipamento": "Embraer E195-E2",
-      "assentos": "136",
-      "etapa": "1",
-      "tipo_operacao": "Domestico",
-      "tipo_servico": "REGULAR DE PASSAGEIROS DOMÉSTICA",
-      "origem_icao": "SBPK",
-      "destino_icao": "SBKP",
-      "partida_iso": "2026-12-21T16:45:00-03:00",
-      "chegada_iso": "2026-12-21T18:35:00-03:00",
-      "partida_brt": "16:45",
-      "chegada_brt": "18:35",
-      "status": "programado",
-      "fonte": "SIROS/ANAC",
-      "rota": "SBKP",
-      "rota_nome": "Campinas / Viracopos"
     }
   ]
 }
